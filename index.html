@@ -2719,6 +2719,7 @@ const REZULTATI = {
   15: "2:1",
   16: "5:1",
   17: "0:4",
+  18: "0:0",
 };
 
 /* STRELCI ZADETKOV - ko je znano, kdo je zabil, dodaj sem: krog: "besedilo s strelci"
@@ -2741,6 +2742,7 @@ const STRELCI = {
   15: { dom: ["Matej Malenšek 41' (11m)", "Matej Malenšek 45'+1"], gost: ["Isaac Tshipamba 65' (11m)"] },
   16: { dom: ["Luka Zahović 18'", "Dario Vizinger 47'", "Isaac Tshipamba 64'", "Niko Osterc 71'", "Luka Zahović 75' (11m)"], gost: ["Josip Ivan Zorica 22'"] },
   17: { dom: [], gost: ["Žan Karničnik 51'", "Tio Cipot 55'", "Žiga Repas 65'", "Isaac Tshipamba 74'"] },
+  18: { dom: [], gost: [] },
 };
 
 fixtures.forEach(f => {
@@ -3031,16 +3033,16 @@ const PREJSNJA_POZICIJA = {
   "Kalcer Radomlje": 10,
 };
 const LESTVICA_PODATKI = {
-  "Aluminij":          {played:17, wins:4, draws:6, losses:7, goalsFor:22, goalsAgainst:17},
-  "Bravo":             {played:17, wins:7, draws:6, losses:4, goalsFor:20, goalsAgainst:18},
-  "Brinje-Grosuplje":  {played:17, wins:4, draws:4, losses:9, goalsFor:16, goalsAgainst:28},
-  "Celje":             {played:16, wins:7, draws:6, losses:3, goalsFor:22, goalsAgainst:14},
-  "Kalcer Radomlje":   {played:16, wins:1, draws:5, losses:10, goalsFor:17, goalsAgainst:35},
-  "Koper":             {played:17, wins:9, draws:6, losses:2, goalsFor:29, goalsAgainst:14},
-  "Maribor":           {played:17, wins:8, draws:6, losses:3, goalsFor:31, goalsAgainst:17},
-  "Mura":              {played:17, wins:2, draws:8, losses:7, goalsFor:16, goalsAgainst:32},
-  "Nafta 1903":        {played:17, wins:6, draws:4, losses:7, goalsFor:23, goalsAgainst:27},
-  "Olimpija":          {played:17, wins:8, draws:5, losses:4, goalsFor:19, goalsAgainst:13},
+  "Aluminij":          {played:18, wins:4, draws:6, losses:8, goalsFor:22, goalsAgainst:18},
+  "Bravo":             {played:18, wins:7, draws:6, losses:5, goalsFor:21, goalsAgainst:20},
+  "Brinje-Grosuplje":  {played:18, wins:4, draws:4, losses:10, goalsFor:16, goalsAgainst:29},
+  "Celje":             {played:18, wins:9, draws:6, losses:3, goalsFor:29, goalsAgainst:16},
+  "Kalcer Radomlje":   {played:18, wins:1, draws:6, losses:11, goalsFor:18, goalsAgainst:40},
+  "Koper":             {played:18, wins:10, draws:6, losses:2, goalsFor:30, goalsAgainst:14},
+  "Maribor":           {played:18, wins:8, draws:7, losses:3, goalsFor:31, goalsAgainst:17},
+  "Mura":              {played:18, wins:3, draws:8, losses:7, goalsFor:17, goalsAgainst:32},
+  "Nafta 1903":        {played:18, wins:7, draws:4, losses:7, goalsFor:24, goalsAgainst:27},
+  "Olimpija":          {played:18, wins:8, draws:5, losses:5, goalsFor:19, goalsAgainst:14},
 };
 
 /* FORMA - zadnjih 5 tekem, od najstarejše do najnovejše: Z = zmaga, N = neodločeno, P = poraz
@@ -3048,15 +3050,15 @@ const LESTVICA_PODATKI = {
    Vrstni red je po datumu odigrane tekme (preložene tekme štejejo po dejanskem datumu).
    Zadnja posodobitev: po 10. krogu. Prazen niz = sivi krogci. */
 const FORMA_RUCNO = {
-  "Aluminij": "NZPPN",
-  "Bravo": "NPZZN",
-  "Brinje-Grosuplje": "NNZPP",
-  "Celje": "NZZZN",
-  "Kalcer Radomlje": "NPPPP",
-  "Koper": "ZZNZN",
-  "Mura": "NNNNP",
-  "Nafta 1903": "NPNPZ",
-  "Olimpija": "NZNZZ",
+  "Aluminij": "ZPPNP",
+  "Bravo": "PZZNP",
+  "Brinje-Grosuplje": "NZPPP",
+  "Celje": "ZZNZZ",
+  "Kalcer Radomlje": "PPPPN",
+  "Koper": "ZNZNZ",
+  "Mura": "NNNPZ",
+  "Nafta 1903": "PNPZZ",
+  "Olimpija": "ZNZZP",
 };
 
 function formaMariborja(){
